@@ -1,5 +1,5 @@
 // ── Single place to update contact & social details ──
-export const WHATSAPP_NUMBER = '+20XXXXXXXXXX' // TODO: replace with the real number
+export const WHATSAPP_NUMBER = '+201552886293'
 
 export const SOCIAL_LINKS = {
   instagram: 'https://instagram.com/apothy.beauty',
